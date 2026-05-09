@@ -1,0 +1,42 @@
+Software Engineer – Full Stack (Python & React)
+Location: Remote
+Employment Type: Full-Time
+
+---
+
+About the Role:
+We are looking for a passionate Software Engineer with 2+ years of experience building scalable web applications. You will work with a cross-functional team to design, build, and maintain our SaaS platform.
+
+Responsibilities:
+- Design and develop RESTful APIs using Python (FastAPI or Flask)
+- Build responsive frontend components using React and TypeScript
+- Write unit and integration tests (pytest, Jest)
+- Collaborate with product managers and designers
+- Conduct code reviews and maintain documentation
+- Deploy and monitor services using Docker and AWS
+
+Required Skills:
+- Python (FastAPI, Flask, Django)
+- React, TypeScript, JavaScript
+- SQL databases (PostgreSQL, MySQL)
+- REST API design
+- Docker, Git, CI/CD pipelines
+- Problem-solving and debugging skills
+
+Nice to Have:
+- Experience with Redis, Celery, or message queues
+- Knowledge of machine learning or data pipelines
+- AWS (EC2, S3, Lambda) experience
+- Agile / Scrum methodology
+
+Qualifications:
+- Bachelor's degree in Computer Science or related field (or equivalent experience)
+- 2+ years of full-stack development experience
+- Strong communication and collaboration skills
+
+What We Offer:
+- Competitive salary and equity
+- Flexible remote-first culture
+- Health, dental, and vision benefits
+- Learning & development budget
+- 30 days paid time off

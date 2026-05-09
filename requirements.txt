@@ -1,0 +1,12 @@
+# ResumeMatch AI – Python dependencies
+# Install with:  pip install -r requirements.txt
+
+gradio                  # Web UI framework
+langchain               # LLM orchestration framework
+langchain-community     # Community integrations (HuggingFace, FAISS, …)
+sentence-transformers   # Embedding model: all-MiniLM-L6-v2
+faiss-cpu               # Vector database (CPU build – no GPU required)
+transformers            # Hugging Face model loading
+torch                   # PyTorch backend for transformers
+pypdf                   # PDF text extraction
+accelerate              # Speeds up HuggingFace model loading

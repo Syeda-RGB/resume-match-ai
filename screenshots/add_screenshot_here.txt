@@ -1,0 +1,8 @@
+Place your application screenshots in this folder.
+
+Suggested filenames:
+  - screenshot_01_upload.png     (Resume upload screen)
+  - screenshot_02_report.png     (Generated screening report)
+  - screenshot_03_overview.png   (Full UI overview)
+
+These images are referenced in README.md.

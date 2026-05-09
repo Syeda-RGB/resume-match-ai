@@ -1,0 +1,41 @@
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# ── Virtual environment ───────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Hugging Face model cache (can be large) ───────────────────
+.cache/
+huggingface_cache/
+
+# ── FAISS indices saved locally ───────────────────────────────
+faiss_index/
+
+# ── Uploaded files / test resumes ────────────────────────────
+*.pdf
+uploads/
+
+# ── OS / editor junk ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# ── Gradio temp files ─────────────────────────────────────────
+gradio_cached_examples/
+flagged/
